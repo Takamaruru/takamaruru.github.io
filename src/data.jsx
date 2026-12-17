@@ -23,7 +23,7 @@ const DATA = {
       role: { ja: "個人開発", en: "Solo" },
       stack: "Tauri · Rust",
       platforms: ["macOS", "Windows"],
-      url: "https://takamaruru.github.io/CapCell_HP/",
+      url: "https://capcell.yoseatume.com/",
       screenshot: "assets/screenshots/CapCell/screenshot.png",
       screenshotScale: 1,
       short: {
@@ -111,7 +111,7 @@ const DATA = {
       role: { ja: "個人開発", en: "Solo" },
       stack: "Go · WebSocket · WebRTC",
       platforms: ["macOS", "Windows", "iOS", "Android", "Web"],
-      url: "https://temportal.koheiya-taka.com/",
+      url: "https://temportal.yoseatume.com/",
       screenshot: "assets/screenshots/Temportal/SS-1.png",
       screenshotScale: 0.85,
       screenshotShiftY: -8,
