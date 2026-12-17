@@ -201,6 +201,7 @@ const DATA = {
 
   // Socials
   links: [
+    { label: "yoseatume（ヨセアツメ）", href: "https://yoseatume.com/" },
     { label: "GitHub", href: "https://github.com/Takamaruru" },
     { label: "X / Twitter", href: "#" },
     { label: "Zenn", href: "https://zenn.dev/takamaru" },
